@@ -8,13 +8,23 @@ Arduino prog for DHT11, DHT22 (AM2302), DHT21 (AM2301) sensor with WiFi, dis-/en
 
 **Screenshots**
 
+MQTT client (terminal output)
+
 [[/img/terminal.png|MQTT]]
 
 
+Website with auto-refersh every 15 seconds
+
 [[/img/web_01.png|Webserver]]
+
+Website with firmware update-message
 
 [[/img/web_02.png|Webserver with Firmware update message]]
 
+Arduino seriell monitor
+
 [[/img/seriell_01.png|seriell monitor]]
+
+Arduino seriell monitor with Firmware update message
 
 [[/img/seriell_02.png|seriell monitor with firmware update message]]
