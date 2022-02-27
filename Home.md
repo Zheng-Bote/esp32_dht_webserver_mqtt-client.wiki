@@ -10,7 +10,6 @@ Arduino prog for DHT11, DHT22 (AM2302), DHT21 (AM2301) sensor with WiFi, dis-/en
 
 [[/img/terminal.png|MQTT]]
 
-[[/img/Screenshot_2021-10-17-12-44-22-211_com.android.chrome.jpg|Screenshoot 02]]
 
 [[/img/web_01.png|Webserver]]
 
